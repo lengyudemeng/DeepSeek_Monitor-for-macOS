@@ -1,0 +1,22 @@
+# Build artifacts
+build/
+.modulecache/
+*.app/
+*.appex/
+
+# Local runtime & secrets (never commit)
+.deepseek-monitor/
+config.json
+state.json
+.env
+.env.*
+
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Generated preview outputs
+layout-preview.png
+/tmp/
